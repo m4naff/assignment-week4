@@ -1,0 +1,10 @@
+/bronze/
+/silver/
+/gold/
+/airflow/
+/logs/*
+!/logs/pipeline.log
+.venv/
+__pycache__/
+.env
+.env.*
