@@ -1,0 +1,97 @@
+2026-12-19T22:35:55Z {"event": "http_attempt", "run_id": "cli-first", "day": "2026-11-03", "page": 1, "attempt": 1, "status": 429}
+2026-12-19T22:35:57Z {"event": "retry_wait", "run_id": "cli-first", "day": "2026-11-03", "page": 1, "attempt": 1, "status": 429, "retry_after_seconds": 2.0, "requested_seconds": 2.223, "waited_seconds": 2.223}
+2026-12-19T22:35:57Z {"event": "http_attempt", "run_id": "cli-first", "day": "2026-11-03", "page": 1, "attempt": 2, "status": 503}
+2026-12-19T22:35:58Z {"event": "retry_wait", "run_id": "cli-first", "day": "2026-11-03", "page": 1, "attempt": 2, "status": 503, "retry_after_seconds": 0.0, "requested_seconds": 1.048, "waited_seconds": 1.049}
+2026-12-19T22:35:58Z {"event": "http_attempt", "run_id": "cli-first", "day": "2026-11-03", "page": 1, "attempt": 3, "status": 200}
+2026-12-19T22:35:58Z {"event": "http_attempt", "run_id": "cli-first", "day": "2026-11-03", "page": 2, "attempt": 1, "status": 200}
+2026-12-19T22:35:58Z {"event": "http_attempt", "run_id": "cli-first", "day": "2026-11-03", "page": 3, "attempt": 1, "status": 200}
+2026-12-19T22:35:58Z {"event": "http_attempt", "run_id": "cli-first", "day": "2026-11-03", "page": 4, "attempt": 1, "status": 200}
+2026-12-19T22:35:58Z {"event": "http_attempt", "run_id": "cli-first", "day": "2026-11-03", "page": 5, "attempt": 1, "status": 200}
+2026-12-19T22:35:58Z {"event": "extract_done", "run_id": "cli-first", "day": "2026-11-03", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:35:59Z {"event": "transform_done", "run_id": "cli-first", "day": "2026-11-03", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:35:59Z {"event": "load_done", "run_id": "cli-first", "day": "2026-11-03", "input_rows": 4, "before_count": 0, "after_count": 4, "day_count": 4}
+2026-12-19T22:35:59Z {"event": "http_attempt", "run_id": "cli-repeat", "day": "2026-11-03", "page": 1, "attempt": 1, "status": 200}
+2026-12-19T22:35:59Z {"event": "http_attempt", "run_id": "cli-repeat", "day": "2026-11-03", "page": 2, "attempt": 1, "status": 200}
+2026-12-19T22:35:59Z {"event": "http_attempt", "run_id": "cli-repeat", "day": "2026-11-03", "page": 3, "attempt": 1, "status": 200}
+2026-12-19T22:35:59Z {"event": "http_attempt", "run_id": "cli-repeat", "day": "2026-11-03", "page": 4, "attempt": 1, "status": 200}
+2026-12-19T22:35:59Z {"event": "http_attempt", "run_id": "cli-repeat", "day": "2026-11-03", "page": 5, "attempt": 1, "status": 200}
+2026-12-19T22:35:59Z {"event": "extract_done", "run_id": "cli-repeat", "day": "2026-11-03", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:35:59Z {"event": "transform_done", "run_id": "cli-repeat", "day": "2026-11-03", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:35:59Z {"event": "load_done", "run_id": "cli-repeat", "day": "2026-11-03", "input_rows": 4, "before_count": 4, "after_count": 4, "day_count": 4}
+2026-12-19T22:36:02Z {"event": "http_attempt", "run_id": "backfill__2026-11-01T00:00:00+00:00", "day": "2026-11-01", "page": 1, "attempt": 1, "status": 200}
+2026-12-19T22:36:02Z {"event": "http_attempt", "run_id": "backfill__2026-11-01T00:00:00+00:00", "day": "2026-11-01", "page": 2, "attempt": 1, "status": 200}
+2026-12-19T22:36:02Z {"event": "http_attempt", "run_id": "backfill__2026-11-01T00:00:00+00:00", "day": "2026-11-01", "page": 3, "attempt": 1, "status": 200}
+2026-12-19T22:36:02Z {"event": "http_attempt", "run_id": "backfill__2026-11-01T00:00:00+00:00", "day": "2026-11-01", "page": 4, "attempt": 1, "status": 200}
+2026-12-19T22:36:02Z {"event": "http_attempt", "run_id": "backfill__2026-11-01T00:00:00+00:00", "day": "2026-11-01", "page": 5, "attempt": 1, "status": 200}
+2026-12-19T22:36:02Z {"event": "extract_done", "run_id": "backfill__2026-11-01T00:00:00+00:00", "day": "2026-11-01", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:36:05Z {"event": "transform_done", "run_id": "backfill__2026-11-01T00:00:00+00:00", "day": "2026-11-01", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:36:08Z {"event": "load_done", "run_id": "backfill__2026-11-01T00:00:00+00:00", "day": "2026-11-01", "input_rows": 4, "before_count": 4, "after_count": 8, "day_count": 4}
+2026-12-19T22:36:11Z {"event": "http_attempt", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 1, "attempt": 1, "status": 200}
+2026-12-19T22:36:11Z {"event": "http_attempt", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 2, "attempt": 1, "status": 200}
+2026-12-19T22:36:11Z {"event": "http_attempt", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 3, "attempt": 1, "status": 503}
+2026-12-19T22:36:12Z {"event": "retry_wait", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 3, "attempt": 1, "status": 503, "retry_after_seconds": 0.0, "requested_seconds": 0.505, "waited_seconds": 0.505}
+2026-12-19T22:36:12Z {"event": "http_attempt", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 3, "attempt": 2, "status": 200}
+2026-12-19T22:36:12Z {"event": "http_attempt", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 4, "attempt": 1, "status": 503}
+2026-12-19T22:36:12Z {"event": "retry_wait", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 4, "attempt": 1, "status": 503, "retry_after_seconds": 0.0, "requested_seconds": 0.548, "waited_seconds": 0.548}
+2026-12-19T22:36:12Z {"event": "http_attempt", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 4, "attempt": 2, "status": 200}
+2026-12-19T22:36:12Z {"event": "http_attempt", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "page": 5, "attempt": 1, "status": 200}
+2026-12-19T22:36:12Z {"event": "extract_done", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:36:15Z {"event": "transform_done", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:36:18Z {"event": "load_done", "run_id": "backfill__2026-11-02T00:00:00+00:00", "day": "2026-11-02", "input_rows": 4, "before_count": 8, "after_count": 12, "day_count": 4}
+2026-12-19T22:36:22Z {"event": "http_attempt", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 1, "attempt": 1, "status": 200}
+2026-12-19T22:36:22Z {"event": "http_attempt", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 2, "attempt": 1, "status": 200}
+2026-12-19T22:36:22Z {"event": "http_attempt", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 3, "attempt": 1, "status": 200}
+2026-12-19T22:36:22Z {"event": "http_attempt", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 4, "attempt": 1, "status": 503}
+2026-12-19T22:36:23Z {"event": "retry_wait", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 4, "attempt": 1, "status": 503, "retry_after_seconds": 0.0, "requested_seconds": 0.602, "waited_seconds": 0.603}
+2026-12-19T22:36:23Z {"event": "http_attempt", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 4, "attempt": 2, "status": 200}
+2026-12-19T22:36:23Z {"event": "http_attempt", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 5, "attempt": 1, "status": 429}
+2026-12-19T22:36:25Z {"event": "retry_wait", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 5, "attempt": 1, "status": 429, "retry_after_seconds": 2.0, "requested_seconds": 2.198, "waited_seconds": 2.198}
+2026-12-19T22:36:25Z {"event": "http_attempt", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "page": 5, "attempt": 2, "status": 200}
+2026-12-19T22:36:25Z {"event": "extract_done", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:36:28Z {"event": "transform_done", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:36:31Z {"event": "load_done", "run_id": "backfill__2026-11-03T00:00:00+00:00", "day": "2026-11-03", "input_rows": 4, "before_count": 12, "after_count": 12, "day_count": 4}
+2026-12-19T22:36:35Z {"event": "http_attempt", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 1, "attempt": 1, "status": 200}
+2026-12-19T22:36:35Z {"event": "http_attempt", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 2, "attempt": 1, "status": 429}
+2026-12-19T22:36:37Z {"event": "retry_wait", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 2, "attempt": 1, "status": 429, "retry_after_seconds": 2.0, "requested_seconds": 2.105, "waited_seconds": 2.106}
+2026-12-19T22:36:37Z {"event": "http_attempt", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 2, "attempt": 2, "status": 200}
+2026-12-19T22:36:37Z {"event": "http_attempt", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 3, "attempt": 1, "status": 200}
+2026-12-19T22:36:37Z {"event": "http_attempt", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 4, "attempt": 1, "status": 200}
+2026-12-19T22:36:37Z {"event": "http_attempt", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 5, "attempt": 1, "status": 429}
+2026-12-19T22:36:39Z {"event": "retry_wait", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 5, "attempt": 1, "status": 429, "retry_after_seconds": 2.0, "requested_seconds": 2.167, "waited_seconds": 2.168}
+2026-12-19T22:36:39Z {"event": "http_attempt", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "page": 5, "attempt": 2, "status": 200}
+2026-12-19T22:36:39Z {"event": "extract_done", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:36:42Z {"event": "transform_done", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:36:45Z {"event": "load_done", "run_id": "backfill__2026-11-04T00:00:00+00:00", "day": "2026-11-04", "input_rows": 4, "before_count": 12, "after_count": 16, "day_count": 4}
+2026-12-19T22:36:49Z {"event": "http_attempt", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "page": 1, "attempt": 1, "status": 200}
+2026-12-19T22:36:49Z {"event": "http_attempt", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "page": 2, "attempt": 1, "status": 200}
+2026-12-19T22:36:49Z {"event": "http_attempt", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "page": 3, "attempt": 1, "status": 200}
+2026-12-19T22:36:49Z {"event": "http_attempt", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "page": 4, "attempt": 1, "status": 503}
+2026-12-19T22:36:49Z {"event": "retry_wait", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "page": 4, "attempt": 1, "status": 503, "retry_after_seconds": 0.0, "requested_seconds": 0.472, "waited_seconds": 0.473}
+2026-12-19T22:36:49Z {"event": "http_attempt", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "page": 4, "attempt": 2, "status": 200}
+2026-12-19T22:36:49Z {"event": "http_attempt", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "page": 5, "attempt": 1, "status": 200}
+2026-12-19T22:36:49Z {"event": "extract_done", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:36:52Z {"event": "transform_done", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:36:55Z {"event": "load_done", "run_id": "backfill__2026-11-05T00:00:00+00:00", "day": "2026-11-05", "input_rows": 4, "before_count": 16, "after_count": 20, "day_count": 4}
+2026-12-19T22:36:59Z {"event": "http_attempt", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "page": 1, "attempt": 1, "status": 200}
+2026-12-19T22:36:59Z {"event": "http_attempt", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "page": 2, "attempt": 1, "status": 200}
+2026-12-19T22:36:59Z {"event": "http_attempt", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "page": 3, "attempt": 1, "status": 503}
+2026-12-19T22:36:59Z {"event": "retry_wait", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "page": 3, "attempt": 1, "status": 503, "retry_after_seconds": 0.0, "requested_seconds": 0.441, "waited_seconds": 0.441}
+2026-12-19T22:36:59Z {"event": "http_attempt", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "page": 3, "attempt": 2, "status": 200}
+2026-12-19T22:36:59Z {"event": "http_attempt", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "page": 4, "attempt": 1, "status": 200}
+2026-12-19T22:36:59Z {"event": "http_attempt", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "page": 5, "attempt": 1, "status": 200}
+2026-12-19T22:36:59Z {"event": "extract_done", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:37:02Z {"event": "transform_done", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:37:04Z {"event": "load_done", "run_id": "backfill__2026-11-06T00:00:00+00:00", "day": "2026-11-06", "input_rows": 4, "before_count": 20, "after_count": 24, "day_count": 4}
+2026-12-19T22:37:08Z {"event": "http_attempt", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 1, "attempt": 1, "status": 200}
+2026-12-19T22:37:08Z {"event": "http_attempt", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 2, "attempt": 1, "status": 503}
+2026-12-19T22:37:08Z {"event": "retry_wait", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 2, "attempt": 1, "status": 503, "retry_after_seconds": 0.0, "requested_seconds": 0.48, "waited_seconds": 0.48}
+2026-12-19T22:37:08Z {"event": "http_attempt", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 2, "attempt": 2, "status": 200}
+2026-12-19T22:37:08Z {"event": "http_attempt", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 3, "attempt": 1, "status": 200}
+2026-12-19T22:37:08Z {"event": "http_attempt", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 4, "attempt": 1, "status": 200}
+2026-12-19T22:37:08Z {"event": "http_attempt", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 5, "attempt": 1, "status": 503}
+2026-12-19T22:37:09Z {"event": "retry_wait", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 5, "attempt": 1, "status": 503, "retry_after_seconds": 0.0, "requested_seconds": 0.473, "waited_seconds": 0.474}
+2026-12-19T22:37:09Z {"event": "http_attempt", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "page": 5, "attempt": 2, "status": 200}
+2026-12-19T22:37:09Z {"event": "extract_done", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "city": "Qəbələ", "pages": 5, "responses": 5, "raw_rows": 96}
+2026-12-19T22:37:11Z {"event": "transform_done", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "input_rows": 96, "silver_rows": 96, "gold_rows": 4, "duplicates": 0}
+2026-12-19T22:37:14Z {"event": "load_done", "run_id": "backfill__2026-11-07T00:00:00+00:00", "day": "2026-11-07", "input_rows": 4, "before_count": 24, "after_count": 28, "day_count": 4}
+2026-12-19T22:37:26Z {"event": "gold_summary", "run_id": "summary", "requests": 57, "statuses": {"429": 4, "503": 8, "200": 45}, "retries": 12, "longest_wait": {"event": "retry_wait", "run_id": "cli-first", "day": "2026-11-03", "page": 1, "attempt": 1, "status": 429, "retry_after_seconds": 2.0, "requested_seconds": 2.223, "waited_seconds": 2.223}, "gold_rows": 28, "peaks": [{"sensor": "S33-3", "day": "2026-11-05", "avg_temp_c": 11.683333333333332, "max_pm25": 49.3, "hours_over_35": 9}]}
